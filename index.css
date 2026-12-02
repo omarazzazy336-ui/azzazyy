@@ -1,0 +1,1982 @@
+@import url('https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Prosto+One&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Prosto+One&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sofadi+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Doppio+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+
+}
+.phoni{
+  display: none;
+}
+
+.top-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 130px;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.70) 35%,
+    rgba(0, 0, 0, 0.10) 70%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 40;              
+  pointer-events: none;
+}
+
+.top-bg.show {
+  opacity: 1;
+}
+
+
+.azzazy {
+  display: inline-block;
+  color: aliceblue;
+  font-weight: 900;
+  font-size: 50px;
+  font-family: "Firjar", sans-serif;
+  z-index: 50;
+  position: absolute;
+  width: fit-content;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  padding: 10px;
+  margin: 5px 0 0;
+  transition: all 0.7s;
+}
+
+.azzazy:hover {
+  text-shadow: 0 0 20px #ffffff;
+  color: #ffbb00;
+  font-size: 100px;
+  transform: translate(-50%, 40px);
+}
+
+.link {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  margin: 0 0 0 10px;
+  padding: 0;
+  list-style: none;
+  font-size: 25px;
+  z-index: 60;
+  box-sizing: border-box;
+}
+
+li {
+  z-index: 60;
+  margin-left: 15px;
+  padding: 5px 5px;
+  overflow: hidden;
+  float: left;
+  box-sizing: border-box;
+  list-style: none;
+  transition: 0.7s;
+}
+
+li a {
+  z-index: 60;
+  padding: 2px 10px;
+  font-family: "Sofadi One", system-ui;
+  text-decoration: none;
+  color: aliceblue;
+}
+
+li:hover {
+  padding: 3px 5px 3px ;
+  background-color: #000000;
+  box-shadow:  0 0 15px #f7f7f5;
+  color: #ffffff;
+  border: solid 2px;
+  border-radius: 20px;
+}
+
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 770px;
+}
+
+.BG {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sentence {
+  position: absolute;
+  left: 50px;
+  bottom: 30px;
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 800;
+  font-size: 50px;
+  color: #ffd900;
+  text-shadow: #000000 0 0 30px;
+  z-index: 20;
+}
+
+.Check {
+  position: absolute;
+  left: 50px;
+  bottom: 180px;
+  display: inline-block;
+  text-decoration: none;
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+  font-size: 30px;
+  color: #ffffff;
+  border: solid 2px #ffffff;
+  background: none;
+  padding: 3px 20px 6px;
+  cursor: pointer;
+  transition: 0.4s;
+  z-index: 20;
+}
+
+.Check:hover {
+  color: #000;
+  background-color: #ffffff;
+}
+
+
+.man_p,
+.women_p {
+  font-weight: 700;
+  font-family: "Merienda";
+  text-align: center;
+  font-size: 50px;
+}
+
+.man,
+.women {
+  z-index: 1000;
+  margin: 50px auto;
+  box-shadow: 0px 0px 10px black;
+  display: flex;
+  justify-content:center;
+  width: 98%;
+  max-height: 500px;
+  gap: 80px;
+  padding: 50px 70px;
+  box-sizing: border-box;
+  border-radius: 20px;
+  background-color: #ffffff;
+}
+
+.women {
+  gap: 150px;
+  max-height: 620px;
+}
+
+.slider {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  direction: ltr;
+  padding-bottom: 130px;  
+}
+
+.track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.track img {
+  overflow: hidden;
+  flex: 0 0 100%;
+  width: 100%;
+  object-fit: cover;
+  box-sizing: border-box;
+  transform-origin: top center;     
+  transition: transform 1s ease;
+  transition-duration: 0.5s;
+}
+
+
+.slider:hover .track img {
+  transform: scale(0.80);
+  max-width: 100%;
+  flex: 0 0 100%;
+  margin: 0 ;
+}
+
+
+.info {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom:0;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.5s ease, transform 0.8s ease;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.info a {
+  font-size: 22px;
+  padding: 1px 10px 4px 10px;
+  border-radius: 4px;
+}
+
+.slider:hover .info {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.info p {
+  margin: 0;
+  color: #000000;
+  font-family: "Barlow", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.check-now {
+  pointer-events: auto;
+  text-decoration: none;
+  color: #000000;
+  border: solid 2px #000000;
+  padding: 5px 20px 8px;
+  font-family: "Barlow", sans-serif;
+  font-size: 20px;
+  transition: 0.4s;
+}
+
+.check-now:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+
+.arrow {
+  position: absolute;
+  top: calc(50% - 65px); 
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 5;
+  opacity: 1;
+  transition-duration: 0.5s;
+}
+
+.arrow:hover {
+  background: rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+  opacity: 1;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+
+
+.img_garl,
+.img_boy {
+  display: flex;
+  justify-content:center;
+  flex-direction: row;
+  max-width: 100%;
+  margin: 5px;
+
+  box-sizing: border-box;
+  
+  
+}
+
+.img_garl img,
+.img_boy img {
+  max-width: 32%;
+  margin:5px;
+ 
+  transition-duration: 0.3s;
+}
+
+.fsh34{
+  display: flex;
+  justify-content:center;
+  flex-direction:column;
+}
+.img_garl .fsh34 img{
+  max-width:100%;
+}  
+
+.img_garl img:hover,
+.img_boy img:hover {
+  filter: brightness(60%);
+  border-radius: 20px;
+}
+
+
+.clothes {
+  font-size: 50px;
+  font-weight: 700;
+  text-align: center;
+  font-family: "Merienda";
+}
+
+.Links {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  width: 100%;
+}
+
+.Links button {
+  margin-bottom: 50px;
+  cursor: pointer;
+  padding: 8px 20px;
+  background: none;
+  border: solid 2px #000000;
+  transition: 0.4s;
+}
+
+.Links a {
+  font-family: "Merienda";
+  font-weight: 700;
+  text-decoration: none;
+  color: #000000;
+  font-size: 30px;
+  transition: 0.4s;
+}
+
+.Links button:hover {
+  background: #000000;
+}
+
+.Links button:hover a {
+  color: #ffffff;
+}
+
+/* ---------- كل خلفية بيضا لوحدها، مخفية لحد الضغط ---------- */
+/* ---------- كل خلفية بيضا لوحدها، مخفية لحد الضغط ---------- */
+.background {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 65%;
+  height: 550px;
+  max-height: 90vh;
+  padding: 20px;
+  background-color: #ffffff;
+  z-index: 2000;
+  border-radius: 20px;
+  box-shadow: #00000091 0 0 20px;
+  box-sizing: border-box;
+  overflow: hidden;          /* يشيل السكرول */
+}
+
+
+.background.show {
+  display: block;
+}
+
+/* ---------- المنتجات: تقليب سلس ---------- */
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;              /* ياخد ارتفاع الخلفية كله */
+}
+
+.item {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease, visibility 0.6s;
+}
+
+.item.current {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.item img {
+  max-height: 460px;
+  max-width: 100%;
+  object-fit: contain;
+  position: absolute;
+  left: 0;
+  top: 35px;
+  
+}
+
+.background .stagewonam .item img{
+  max-height: 510px;
+  max-width: 100%;
+  object-fit: contain;
+  position: absolute;
+  left: 100px;
+  top: 15px;
+}
+
+.stagewonam1 .item img{
+   max-height: 550px;
+  max-width: 100%;
+  object-fit: contain;
+  position: absolute;
+  left: 95px;
+  top: 0px;
+}
+
+
+
+
+.item p {
+  
+  line-height: 1.6;
+  position: absolute;
+  right: 0;
+  top: 100px;
+  text-align:wrap;
+  text-align: start;
+  width: 43%;
+  margin: 0;
+   font-family: "DM Sans", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  border-radius:20px ;
+}
+
+.item .address{
+  line-height: 1.6;
+  position: absolute;
+  right: 0;
+  top: 60px;
+  text-align:wrap;
+  text-align: start;
+  width: 43%;
+  margin: 0;
+  font-weight:500;
+  font-family: "Barlow", sans-serif;
+  font-size: 22px;
+  border-radius:20px ;
+  color: #880000;
+}
+
+.price-row .evaluation{
+  position: absolute;
+  top:110px;
+  display: flex;
+  align-items:center;
+  justify-content:center;
+  gap: 50px;
+  height: 100%;
+  width: 50%;
+  
+}
+
+
+
+.item h1 {
+  font-weight:500;
+  margin: 0;
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 28px;
+
+}
+
+.item del {
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 20px;
+  color: #880000;
+  
+}
+
+.stars {
+  z-index: 1000;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+
+
+.price-row .xl{
+  position: absolute;
+  right: 0;
+  top:40px;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction:row;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  font-size: 50px;
+  z-index: 1000;
+ 
+}
+
+
+.xl button{
+  transition-duration:0.5s;
+  background: none;
+  border-radius: 2px;
+  border: solid 1px black;
+  font-size: 22px;
+  min-width: 35px;
+  transition-duration:0.5s ;
+
+}
+.xl button:hover{
+  background-color: #880000;
+  color:white
+
+}
+
+
+
+.price-row .communication{
+
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 50px;
+  top:-50px
+}
+
+
+.communication button{
+  background-color: #880000;
+  padding: 10px;
+  border-radius: 10px;
+  border: solid 1px black;
+  color: #f7f7f5;
+  box-shadow: 0 0 5px black ;
+  font-size:17px;
+  z-index: 1000;
+  transition: 0.2s; 
+
+}
+.communication button:hover{
+    margin-bottom:5px ;
+
+}
+
+
+.communication button a{
+  text-decoration:none;
+  color:#ffffff;
+  font-size:17px;
+}
+
+.communication .Skip{ 
+  background-color: #ffffff;
+  color: #880000;
+    font-size:17px;
+    font-weight: 500;
+}
+
+
+
+
+/* ---------- أسهم التقليب وزرار الإغلاق ---------- */
+.p-prev,
+.p-next {
+  
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.4s;
+  z-index: 5;
+}
+
+.p-prev:hover,
+.p-next:hover {
+  background: #880000;
+}
+
+.p-prev { left: 15px; }
+.p-next { right: 395px; }
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 6;
+  transition-duration: 0.5s;
+}
+.close-btn:hover{
+  background:rgb(163, 0, 0);
+  color: #ffffff;
+
+
+}
+
+
+
+
+@media (max-width: 600px) {
+
+
+html {
+  scroll-behavior: smooth;
+  margin: 0;
+
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  
+ 
+
+}
+
+
+
+
+
+
+.azzazy {
+
+  color: aliceblue;
+  font-weight: 900;
+  font-size: 50px;
+  font-family: "Firjar", sans-serif;
+  z-index: 50;
+  position: absolute;
+  text-align: center;
+  padding: 10px;
+  margin: 70px 0;
+  transition: all 0.7s;
+}
+
+.azzazy:hover {
+  text-shadow: 0 0 20px #ffffff;
+  color: #ffe9e9;
+  font-size: 70px;
+  text-align: center;
+
+}
+
+.link {
+  position: absolute;
+  top: 20px;
+  left: -6px;
+  margin: 7px 0 10px 10px;
+  padding: 0;
+  list-style: none;
+  font-size: 25px;
+  z-index: 60;
+  box-sizing: border-box;
+}
+
+li {
+  z-index: 60;
+  margin-left: 15px;
+  padding: 5px 0;
+  overflow: hidden;
+  float: left;
+  box-sizing: border-box;
+  list-style: none;
+  transition: 0.7s;
+
+}
+
+li a {
+  z-index: 60;
+  padding: 2px 10px 4px;
+  width: fit-content;
+  font-family: "Sofadi One", system-ui;
+  font-size: 20px;
+  text-decoration: none;
+  color: aliceblue;
+}
+
+li:hover {
+  padding: 3px 5px 6px ;
+  background-color: #000000;
+  box-shadow:  0 0 15px #f7f7f5;
+  color: #ffffff;
+  border: solid 2px;
+  border-radius: 20px;
+}
+
+
+.hero {
+  position: relative;
+  top: 0;
+  left: 0;
+  margin: 0;
+  height: 0;
+
+
+
+
+}
+.BG{
+  display: none;
+}
+
+.phoni {
+  width: 100%;
+  object-fit: cover;
+  display: flex;
+  position:relative;
+
+
+
+}
+
+.sentence{
+  left: 0;
+  position:relative;
+  top:-170px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  color: #ffd900;
+  text-shadow: #000000 0 0 30px;
+  z-index: 20;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.hero .Check {
+  position:relative;
+  top:-380px;
+  left:30px;
+  padding: 7px 20px;
+  text-decoration: none;
+  font-family: "Barlow", sans-serif;
+  font-weight: 300;
+  font-size: 30px;
+  color: #ffffff;
+  border: solid 2px #ffffff;
+  background: none;
+  height: fit-content;
+  cursor: pointer;
+  transition: 0.4s;
+  z-index: 20;
+}
+.Check:hover {
+  color: #000;
+  background-color: #ffffff;
+}
+
+
+.man_p,
+.women_p {
+  font-weight: 700;
+  font-family: "Merienda";
+  text-align: center;
+  font-size: 40px;
+  margin: 50px auto;
+
+
+}
+
+
+.man,
+.women {
+  z-index: 1000;
+  margin: 50px auto;
+  box-shadow: 0px 0px 10px black;
+  display: flex;
+  justify-content:center;
+  width: 95%;
+  max-height: 200px;
+  gap: 0px;
+  padding: 20px 10px 0;
+  box-sizing: border-box;
+  border-radius: 20px;
+  
+}
+.women{
+  max-height: 285px;
+  padding: 10px 10px 0;
+
+}
+
+
+
+.slider {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  direction: ltr;
+  
+ 
+}
+
+.track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.track img {
+  overflow: hidden;
+  flex: 0 0 100%;
+  width: 100%;
+  box-sizing: border-box;
+  transform-origin: top center;     
+  transition: transform 1s ease;
+  transition-duration: 0.5s;
+}
+
+
+.slider:hover .track img {
+  transform: scale(0.87);
+  max-width: 15
+  
+  0%;
+  flex: 0 0 100%;
+  margin: 0 ;
+}
+
+
+.info {
+  position: absolute;
+  top: 85px;
+  left: 0;
+  right: 0;
+  bottom:0;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 20px;
+  box-sizing: border-box;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.5s ease, transform 0.8s ease;
+  pointer-events: none;
+  z-index: 3;
+
+}
+
+.women .info {
+  position: relative;
+  max-height:85px;
+
+
+}
+
+
+
+.info a {
+  white-space: nowrap;
+  font-size: 14px;
+  padding: 4px 7px 4px 7px;
+  border-radius: 4px;
+}
+
+.women .info{
+  position: absolute;
+  top: 200px;
+
+}
+
+
+
+
+
+
+
+.slider:hover .info {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.info p {
+  margin: 0;
+  color: #000000;
+  font-family: "Barlow", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.check-now {
+  pointer-events: auto;
+  text-decoration: none;
+  color: #000000;
+  border: solid 2px #000000;
+  padding: 5px 20px 5px;
+  font-family: "Barlow", sans-serif;
+  font-size: 20px;
+  transition: 0.4s;
+}
+
+.check-now:hover {
+  background: #ffffff;
+  color: #000000;
+}
+
+
+.arrow {
+  margin: -10px;
+  position: absolute;
+  align-items: center;
+  top: calc(50% - 10px); 
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #4e4e4eda;
+  font-size: 12px;
+  cursor: pointer;
+  z-index: 100;
+  opacity: 1;
+  transition-duration: 0.5s;
+}
+
+.arrow:hover {
+  background: rgba(255, 255, 255, 0.85);
+  color: #000000;
+  opacity: 1;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+
+
+.img_garl,
+.img_boy {
+  display: flex;
+  justify-content:center;
+  flex-direction: row;
+  max-width: 98%;
+  margin: 5px;
+
+  box-sizing: border-box;
+  
+  
+}
+
+.img_garl img,
+.img_boy img {
+  max-width: 32%;
+  margin:3px;
+  transition-duration: 0.3s;
+}
+
+.fsh34{
+  display: flex;
+  justify-content:center;
+  flex-direction:column;
+}
+.img_garl .fsh34 img{
+  max-width:100%;
+}  
+
+.img_boy img:hover, 
+.img_garl img:hover{
+  filter: brightness(60%);
+  border-radius: 20px;
+ 
+}
+
+
+.clothes  {
+  position:relative;
+  top:-15px;
+  width: 80%;
+  font-size: 35px;
+  font-weight: 700;
+  text-align: center;
+  font-family: "Merienda";
+  margin: 50px auto;
+}
+
+.Links {
+  margin-bottom: 50px;
+
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  
+}
+
+.Links button {
+  margin-bottom: 5px;
+  cursor: pointer;
+  padding: 8px 12px;
+  background: none;
+  border: solid 2px #000000;
+  transition: 0.4s;
+}
+
+.Links a {
+  font-family: "Merienda";
+  font-weight: 700;
+  text-decoration: none;
+  color: #000000;
+  font-size: 30px;
+  transition: 0.4s;
+}
+.Links .phone {
+  order: 3;
+}
+
+
+.Links button:hover {
+  background: #000000;
+}
+
+.Links button:hover a {
+  color: #ffffff;
+}
+
+/*------------------------------ حلفيه الفون ------------------------------*/
+/*------------------------------ حلفيه الفون ------------------------------*/
+/*------------------------------ حلفيه الفون ------------------------------*/
+/*------------------------------ حلفيه الفون ------------------------------*/
+
+
+
+.background {
+  display: none;
+  position: fixed;
+  padding-bottom:30px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  height: 650px;
+  max-height: 90vh;
+  padding: 20px;
+  background-color: #ffffff;
+  z-index: 2000;
+  border-radius: 20px;
+  box-shadow: #00000091 0 0 20px;
+  box-sizing: border-box;
+  overflow: hidden;          /* يشيل السكرول */
+}
+
+
+.background.show {
+  display: block;
+}
+
+/* ---------- المنتجات: تقليب سلس ---------- */
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;              /* ياخد ارتفاع الخلفية كله */
+}
+
+.item {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease, visibility 0.6s;
+}
+
+.item.current {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.item img {
+  max-height: 460px;
+  max-width: 97%;
+  object-fit: contain;
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  
+}
+
+.background .stagewonam .item img{
+  max-height: 510px;
+  max-width: 100%;
+  object-fit: contain;
+  position: absolute;
+  left: 90px;
+  top: 15px;
+}
+
+.stagewonam1 .item img{
+   max-height: 550px;
+  max-width: 100%;
+  object-fit: contain;
+  position: absolute;
+  left: 65px;
+  top: -15px;
+}
+
+
+
+
+.item p {
+  
+  line-height: 1.2;
+  position: relative;
+  right: 0;
+  top:-50px;
+  text-align:wrap;
+  text-align: center;
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  border-radius:20px ;
+
+}
+
+.item .address{
+ display:none;
+}
+
+  
+.price-row .evaluation{
+  position: absolute;
+  top:-135px;
+  left: 0;
+  display: flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap: 50px;
+  height: 100%;
+  width: 100%;
+
+  margin: 0 auto;
+  
+}
+
+
+
+.item h1  {
+  font-weight:500;
+  margin: 0;
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 28px;
+
+
+
+}
+
+.item del {
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 20px;
+  color: #880000;
+  
+}
+
+.stars {
+  z-index: 1000;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 3px;
+  text-align: nowrap;
+}
+
+
+
+.price-row .xl{
+  position: absolute;
+  right: 0;
+  top:0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction:row;
+  justify-content: center;
+  align-items: flex-end;
+  gap: px;
+  font-size: 50px;
+  z-index: 1000;
+
+  
+ 
+}
+
+
+.xl button{
+  position: relative;
+  right: 0;
+  top:-180px;
+  transition-duration:0.5s;
+  background: none;
+  border-radius: 2px;
+  border: solid 1px black;
+  font-size: 22px;
+  min-width: 35px;
+  transition-duration:0.5s ;
+
+}
+.xl button:hover{
+  background-color: #880000;
+  color:white
+
+}
+
+
+
+.price-row .communication{
+
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 50px;
+  top:0;
+  left:0;
+  
+}
+
+
+.communication button{
+  background-color: #880000;
+  padding:8px 10px;
+  border-radius: 1px 10px;
+  border: solid 1px black;
+  color: #f7f7f5;
+  box-shadow: 0 0 5px black ;
+  font-size:17px;
+  z-index: 1000;
+  transition: 0.2s; 
+
+}
+.communication button:hover{
+    margin-bottom:5px ;
+
+}
+
+
+.communication button a{
+  text-decoration:none;
+  color:#ffffff;
+  font-size:17px;
+}
+
+.communication .Skip{ 
+  background-color: #ffffff;
+  color: #880000;
+    font-size:17px;
+    font-weight: 500;
+}
+
+
+
+
+/* ---------- أسهم التقليب وزرار الإغلاق ---------- */
+.p-prev,
+.p-next {
+  
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.4s;
+  z-index: 5;
+}
+
+.p-prev:hover,
+.p-next:hover {
+  background: #880000;
+}
+
+.p-prev { left: 5px; }
+.p-next { right: 5px; }
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 6;
+  transition-duration: 0.5s;
+}
+.close-btn:hover{
+  background:rgb(163, 0, 0);
+  color: #ffffff;
+}
+
+/* ------------------------------------------- womennn ---------------------------------------------------*/
+/* ------------------------------------------- womennn ---------------------------------------------------*/
+/* ------------------------------------------- womennn ---------------------------------------------------*/
+/* ------------------------------------------- womennn ---------------------------------------------------*/
+/* ------------------------------------------- womennn ---------------------------------------------------*/
+.womennn .background {
+  display: none;
+  position: fixed;
+  padding-bottom:30px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  height: 680px;
+  max-height: 90vh;
+  padding: 20px;
+  background-color: #ffffff;
+  z-index: 2000;
+  border-radius: 20px;
+  box-shadow: #00000091 0 0 20px;
+  box-sizing: border-box;
+  overflow: hidden;          /* يشيل السكرول */
+}
+
+
+.womennn .background.show {
+  display: block;
+}
+
+/* ---------- المنتجات: تقليب سلس ---------- */
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;              /* ياخد ارتفاع الخلفية كله */
+}
+
+.womennn .item {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease, visibility 0.6s;
+  
+}
+
+.womennn .item.current {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.womennn .item img {
+  height: 400px;
+  width:100%;
+  object-fit: contain;
+  position: relative;
+  left: 5px;
+  top: 5px;
+  
+}
+
+.womennn .background .stagewonam .item img{
+  height: 430px;
+  width: 100%;
+  object-fit: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left:0;
+  top: 15px;
+  margin: 0 auto;
+ 
+}
+
+.womennn .stagewonam1 .item img{
+  height: 460px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  position: absolute;
+  left: 0;
+  top: 0px;
+  margin: 0 auto;
+}
+
+
+
+
+.womennn .item p {
+  
+  line-height: 1.5;
+  position: absolute;
+  right: 0;
+  top: -70px;
+  text-align:wrap;
+  text-align: center;
+  width: 100%;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  border-radius:20px ;
+}
+
+.womennn.item .address{
+ display:none;
+}
+
+  
+.womennn .price-row .evaluation{
+  position: absolute;
+  top:-155px;
+  display: flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap: 70px;
+  height: 100%;
+  width: 100%;
+  
+}
+
+
+
+.womennn .item h1 {
+  font-weight:500;
+  margin: 0;
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 28px;
+
+}
+
+.womennn .item del {
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 20px;
+  color: #880000;
+  
+}
+
+.womennn .stars {
+  z-index: 1000;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+
+
+.womennn .price-row .xl{
+  position:absolute;
+  right: 0;
+  top:-25px;
+  min-width: 100%;
+  height: 100%;
+  display: flex;
+
+  gap: 50px;
+
+ 
+}
+
+
+.womennn .xl button{
+  transition-duration:0.5s;
+  background: none;
+  border-radius: 2px;
+  border: solid 1px black;
+  font-size: 22px;
+  min-width: 35px;
+  transition-duration:0.5s ;
+
+}
+.womennn .xl button:hover{
+  background-color: #880000;
+  color:white
+
+}
+
+
+
+.womennn .price-row .communication{
+
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 100px;
+  top:-15px;
+  left:0;
+  
+}
+
+
+.womennn .communication button{
+  background-color: #880000;
+  padding:8px 10px;
+  border-radius: 1px 10px;
+  border: solid 1px black;
+  color: #f7f7f5;
+  box-shadow: 0 0 5px black ;
+  font-size:17px;
+  z-index: 1000;
+  transition: 0.2s; 
+
+}
+.womennn .communication button:hover{
+    margin-bottom:5px ;
+
+}
+
+
+.womennn .communication button a{
+  text-decoration:none;
+  color:#ffffff;
+  font-size:17px;
+}
+
+.womennn .communication .Skip{ 
+  background-color: #ffffff;
+  color: #880000;
+    font-size:17px;
+    font-weight: 500;
+}
+
+
+
+
+/* ---------- أسهم التقليب وزرار الإغلاق ---------- */
+.womennn .p-prev,
+.p-next {
+  
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.4s;
+  z-index: 5;
+}
+
+.womennn .p-prev:hover,
+.p-next:hover {
+  background: #880000;
+}
+
+.womennn .p-prev { left: 5px; }
+.p-next { right: 5px; }
+
+.womennn .close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 6;
+  transition-duration: 0.5s;
+}
+.womennn .close-btn:hover{
+  background:rgb(163, 0, 0);
+  color: #ffffff;
+}
+
+
+}
+
+/* ===== ظبط الفونات الأصغر من فونك: بتصغّر التصميم بالنسبة بس ===== */
+
+/* فون عرضه حوالي 375 */
+@media (max-width: 391px) {
+  
+.womennn .background {
+  display: none;
+  position: fixed;
+  padding-bottom:30px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  height: 680px;
+  max-height: 90vh;
+  padding: 20px;
+  background-color: #ffffff;
+  z-index: 2000;
+  border-radius: 20px;
+  box-shadow: #00000091 0 0 20px;
+  box-sizing: border-box;
+  overflow: hidden;          /* يشيل السكرول */
+}
+
+
+.womennn .background.show {
+  display: block;
+}
+
+/* ---------- المنتجات: تقليب سلس ---------- */
+.stage {
+  position: relative;
+  width: 100%;
+  height: 100%;              /* ياخد ارتفاع الخلفية كله */
+}
+
+.womennn .item {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(40px);
+  transition: opacity 0.6s ease, transform 0.6s ease, visibility 0.6s;
+  
+}
+
+.womennn .item.current {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.womennn .item img {
+  height: 400px;
+  width:100%;
+  object-fit: contain;
+  position: relative;
+  left: 5px;
+  top: 5px;
+  
+}
+
+.womennn .background .stagewonam .item img{
+  height: 390px;
+  width: 100%;
+  object-fit: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left:0;
+  top: 15px;
+  margin: 0 auto;
+ 
+}
+
+.womennn .stagewonam1 .item img{
+  height: 410px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  position: absolute;
+  left: 0;
+  top: 0px;
+  margin: 0 auto;
+}
+
+
+
+
+.womennn .item p {
+  
+  line-height: 1;
+  position: relative;
+  right: 0;
+  top: -20px;
+  text-align:wrap;
+  text-align: center;
+  width: 100%;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  border-radius:20px ;
+}
+
+.womennn.item .address{
+ display:none;
+}
+
+  
+.womennn .price-row .evaluation{
+  position: relative;
+  top: -120px;;
+  display: flex;
+  align-items:center;
+  justify-content:center;
+  gap: 70px;
+  height: 100%;
+  width: 100%;
+  
+}
+
+
+
+.womennn .item h1 {
+  font-weight:500;
+  margin: 0;
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 28px;
+
+}
+
+.womennn .item del {
+  font-family: "Google Sans Flex", sans-serif;
+  font-size: 20px;
+  color: #880000;
+  
+}
+
+.womennn .stars {
+  z-index: 1000;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 3px;
+}
+
+
+
+.womennn .price-row .xl{
+  position:absolute;
+  right: 0;
+  top:20px;
+  min-width: 100%;
+  height: 100%;
+  display: flex;
+
+  gap: 50px;
+  background-color: #880000af;
+ 
+}
+
+
+.womennn .xl button{
+  transition-duration:0.5s;
+  background: none;
+  border-radius: 2px;
+  border: solid 1px black;
+  font-size: 22px;
+  min-width: 35px;
+  transition-duration:0.5s ;
+
+}
+.womennn .xl button:hover{
+  background-color: #880000;
+  color:white
+
+}
+
+
+
+.womennn .price-row .communication{
+
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 50px;
+  top:-15px;
+  left:0;
+  
+}
+
+
+.womennn .communication button{
+  background-color: #880000;
+  padding:8px 10px;
+  border-radius: 1px 10px;
+  border: solid 1px black;
+  color: #f7f7f5;
+  box-shadow: 0 0 5px black ;
+  font-size:17px;
+  z-index: 1000;
+  transition: 0.2s; 
+
+}
+.womennn .communication button:hover{
+    margin-bottom:5px ;
+
+}
+
+
+.womennn .communication button a{
+  text-decoration:none;
+  color:#ffffff;
+  font-size:17px;
+}
+
+.womennn .communication .Skip{ 
+  background-color: #ffffff;
+  color: #880000;
+    font-size:17px;
+    font-weight: 500;
+}
+
+
+
+
+/* ---------- أسهم التقليب وزرار الإغلاق ---------- */
+.womennn .p-prev,
+.p-next {
+  
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.4s;
+  z-index: 5;
+}
+
+.womennn .p-prev:hover,
+.p-next:hover {
+  background: #880000;
+}
+
+.womennn .p-prev { left: 5px; }
+.p-next { right: 5px; }
+
+.womennn .close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: #000000;
+  font-size: 18px;
+  cursor: pointer;
+  z-index: 6;
+  transition-duration: 0.5s;
+}
+.womennn .close-btn:hover{
+  background:rgb(163, 0, 0);
+  color: #ffffff;
+}
+
+
+
+
+
+
+}
+
+
